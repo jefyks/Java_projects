@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Gasoek+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+ul {
+    list-style: none; /* Убираем маркеры */
+    padding: 0; /* Убираем отступы вокруг списка */
+}
+
+li {
+    display: inline-block;
+    margin-right: 10px; /* Отступ справа между элементами */
+    padding: 10px 32px; /* Внутренние отступы (верх/низ и лев/прав) */
+    text-align: center;
+}
+
+li a {
+    text-decoration: none;
+    color: #756F6C;
+}
+
+li a:hover {
+    color: black;
+}
+
+nav {
+    margin-top: 1vw;
+    display: flex;
+    background-color: #C6DCFF;
+    flex-direction: column;
+    align-items: center;
+    width: 400px;
+    height: 39px;
+    background-color: white;
+    padding: 30px;
+    text-align: center;
+    border-radius: 40px;
+}
+
+header {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    background-color: #C6DCFF;
+    flex-direction: column;
+    align-items: center;
+}
+
+.__headermain__ {
+    text-align: center;
+    padding-top: 5vw;
+    width: 50vw;
+    height: 50vh;
+}
+
+.__headercenter__ {
+    text-align: center;
+    width: 400px;
+    margin-left: 13vw;
+}
+
+h1 {
+    font-size: 90px;
+    font-family: "Gasoek One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: #0053D4;
+}
+
+p {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    color: #0053D4;
+}
